@@ -23,3 +23,11 @@ Sklearn Breast Cancer Dataset (`load_breast_cancer()`)
 - Python
 - Scikit-learn
 - Matplotlib
+
+## Recorded Notebook Results
+- Linear SVM Accuracy: `0.9737`
+- RBF SVM Accuracy: `0.9825`
+- Best GridSearchCV Params: `{'svm__C': 10, 'svm__gamma': 0.01, 'svm__kernel': 'rbf'}`
+- Best CV Accuracy: `0.9802`
+
+*(Values taken directly from executed outputs in `Task11_SVM_Breast_Cancer_Classification.ipynb`; built-in `load_breast_cancer` dataset. Guided learning assignment — Elevate Labs AI & ML Internship.)*
